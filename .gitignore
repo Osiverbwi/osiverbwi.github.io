@@ -1,6 +1,18 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# Private & sensitive source files (never commit or publish)
+private/
+*CV*.pdf
+*.pdf
+
+# OS & Editor artifacts
 .DS_Store
 Thumbs.db
 desktop.ini
 .vscode/
 .idea/
-node_modules/

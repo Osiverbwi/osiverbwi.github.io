@@ -1,0 +1,1047 @@
+{
+  "profile": {
+    "name": "HALIMIK",
+    "handle": "osiverbwi",
+    "avatarSrc": "",
+    "location": {
+      "id": "Banyuwangi, Jawa Timur, Indonesia",
+      "en": "Banyuwangi, East Java, Indonesia",
+      "zh": "印度尼西亚东爪哇省外南梦 (Banyuwangi)"
+    },
+    "positioning": {
+      "id": "Profesional Digital Multidisiplin — Graphic Design, UI/UX Design, E-Commerce Operations & NOC Technical Support",
+      "en": "Multidisciplinary Digital Professional combining Graphic Design, UI/UX Design, E-Commerce Operations, and NOC & Technical Support",
+      "zh": "跨领域数字专业人士 — 融合平面设计、UI/UX 设计、电商运营及网络运维 (NOC) 技术支持"
+    },
+    "heroHeadline": {
+      "id": "Merancang visual yang jernih, produk digital yang terstruktur, dan operasional yang andal.",
+      "en": "Designing clear visual systems, structured digital products, and reliable operations.",
+      "zh": "打造清晰的视觉系统、严谨的数字产品体验与可靠的技术运营支撑。"
+    },
+    "summary": {
+      "id": "Profesional serba bisa dengan rekam jejak lebih dari 4 tahun dalam Desain Grafis, UI/UX Design, Operasional E-Commerce, serta Dukungan Teknis Jaringan (NOC) & Layanan Pelanggan. Terbukti memimpin proyek visual rebranding, merancang antarmuka sistem web dan aplikasi mobile (CRM & Cloud Hosting), mengoptimalkan penjualan marketplace melalui SEO dan live streaming, serta memelihara keandalan infrastruktur jaringan retail 24/7. Penerima predikat Karyawan Terbaik Tahunan (The Best of The Year 2024).",
+      "en": "Versatile digital professional with over 4 years of track record across Graphic Design, UI/UX Design, E-Commerce Operations, and NOC & Customer Support. Proven experience leading visual rebranding projects, designing web and mobile interfaces (CRM & Cloud Hosting), driving marketplace conversions via SEO and live streaming, and maintaining 24/7 retail network infrastructure. Awarded Best Employee of the Year (The Best of The Year 2024).",
+      "zh": "拥有超过 4 年平面设计、UI/UX 设计、电商运营以及网络运维 (NOC) 与客户支持经验的复合型专业人士。曾主导品牌视觉重塑、设计 Web CRM 与云主机应用界面、通过 SEO 与直播电商提升店铺转化，并保障 7×24 小时零售宽带网络稳定运行，获评 2024 年度最佳员工 (The Best of The Year 2024)。"
+    },
+    "aboutNarrative": {
+      "id": [
+        "Latar belakang saya tumbuh di persimpangan tiga bidang yang jarang berjalan bersama: ketelitian produksi desain grafis & pra-cetak, perancangan sistem antarmuka UI/UX, serta realitas operasional bisnis e-commerce dan infrastruktur jaringan ISP.",
+        "Pengalaman langsung menangani alur jaringan fiber optik (NOC), penyusunan SOP layanan pelanggan, hingga koordinasi cetak kemasan ke manufaktur luar negeri (Tiongkok) membuat setiap rancangan visual dan produk digital yang saya buat berpijak pada kebutuhan pengguna sekaligus kesiapan teknis di lapangan."
+      ],
+      "en": [
+        "My work sits at the intersection of three disciplines that rarely overlap: print & brand visual craft, structured UI/UX product architecture, and day-to-day execution in e-commerce operations and ISP network support.",
+        "Hands-on involvement across fiber-optic NOC workflows, customer service SOP standardization, and cross-border packaging manufacturing coordination (China) grounds every design decision in both user clarity and operational feasibility."
+      ],
+      "zh": [
+        "我的职业背景横跨三个紧密协作的领域：平面与印前视觉制作、结构化 UI/UX 产品架构设计，以及电商日常运营与宽带网络运维 (NOC) 实战。",
+        "从光纤网络故障排查、客服 SOP 标准化建设，到对接中国包装工厂的印刷色准与工艺沟通，这些一线经验使我的每一项视觉与数字产品设计都兼顾用户体验与实际落地可行性。"
+      ]
+    },
+    "links": {
+      "email": "osiverbwi@gmail.com",
+      "linkedin": "https://www.linkedin.com/in/halimik",
+      "dribbble": "https://dribbble.com/osiverbwi",
+      "slides": "https://docs.google.com/presentation/d/1fvqH2Ca5gcVJwyaFfBkdXkr2NePBSxh3osmXMMEOBdQ/edit?usp=drive_link",
+      "drive": "https://drive.google.com/drive/folders/1EL2jJFdgBxhYmndXVEKaFp9q-bR2oe_e"
+    }
+  },
+  "expertise": [
+    {
+      "id": "ui-ux",
+      "indexNumber": "01",
+      "title": {
+        "id": "UI/UX & Desain Produk Digital",
+        "en": "UI/UX & Digital Product Design",
+        "zh": "UI/UX 与数字产品设计"
+      },
+      "summary": {
+        "id": "Merancang arsitektur informasi, alur pengguna, wireframe, dan prototipe antarmuka web serta aplikasi mobile yang jelas untuk kebutuhan bisnis maupun pelanggan.",
+        "en": "Designing information architecture, user flows, wireframes, and interactive prototypes for web platforms and mobile self-service applications.",
+        "zh": "构建信息架构、用户流程图、线框图及交互原型，覆盖 Web 业务后台与移动端自助服务应用。"
+      },
+      "capabilities": {
+        "id": [
+          "Information Architecture (IA) & User Flow",
+          "Customer Journey Map (CJM) & UX Research Insight",
+          "Wireframing, UI Design System & Prototyping (Figma)",
+          "Dasbor Web CRM & Aplikasi Mobile Self-Service",
+          "UX Writing & Usability Testing"
+        ],
+        "en": [
+          "Information Architecture (IA) & User Flow",
+          "Customer Journey Mapping (CJM) & UX Research Insight",
+          "Wireframing, Component Variants & Prototyping (Figma)",
+          "Web CRM Dashboards & Mobile Self-Service Apps",
+          "UX Writing & Usability Testing"
+        ],
+        "zh": [
+          "信息架构 (IA) 与用户流程图设计",
+          "用户旅程图 (CJM) 与 UX 研究洞察",
+          "线框图、组件变体系统与 Figma 交互原型",
+          "Web CRM 管理后台与移动端自助服务应用",
+          "UX 文案撰写与可用性测试"
+        ]
+      },
+      "tools": [
+        "Figma (Autolayout, Component, Variant)",
+        "Wireframing",
+        "User Flow",
+        "UX Research",
+        "Usability Testing"
+      ]
+    },
+    {
+      "id": "branding-print",
+      "indexNumber": "02",
+      "title": {
+        "id": "Desain Grafis, Branding & Pra-Cetak",
+        "en": "Graphic Design, Branding & Pre-Press",
+        "zh": "平面设计、品牌重塑与印前制作"
+      },
+      "summary": {
+        "id": "Membangun identitas merek, materi promosi digital/cetak, kemasan produk fisik hingga kesiapan produksi massal dan koordinasi manufaktur.",
+        "en": "Crafting brand identities, digital and print marketing collateral, and production-ready physical packaging including overseas manufacturer coordination.",
+        "zh": "打造品牌视觉识别、线上线下宣传物料及实物产品包装设计，具备对接海外包装工厂的标准校色与印前经验。"
+      },
+      "capabilities": {
+        "id": [
+          "Visual Rebranding & Pemeliharaan Brand Guideline",
+          "Desain Kemasan Produk (Packaging) & Koordinasi Manufaktur (Tiongkok)",
+          "Mobile Branding Armada Operasional & Materi Promosi ISP",
+          "Prosedur Pra-Cetak: Imposition, Konversi CMYK, Bleed & Crop Marks",
+          "Desain Media Cetak Offset & Digital (Katalog, Brosur, Banner)"
+        ],
+        "en": [
+          "Visual Rebranding & Brand Guideline Governance",
+          "Physical Packaging Design & Overseas Manufacturer Coordination (China)",
+          "Fleet Mobile Branding & ISP Promotional Collateral",
+          "Pre-Press Procedures: Imposition, CMYK Conversion, Bleed & Crop Marks",
+          "Offset & Digital Print Design (Catalogs, Brochures, Banners)"
+        ],
+        "zh": [
+          "品牌视觉重塑与品牌规范管理",
+          "产品外包装设计及对接中国制造工厂协调色准与印刷精度",
+          "运营车队车身涂装设计与 ISP 宣传物料制作",
+          "印前规范：拼版 (Imposition)、CMYK 转换、出血与裁切线",
+          "胶印与数码印刷品设计（产品画册、折页、展架横幅）"
+        ]
+      },
+      "tools": [
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "CorelDRAW",
+        "Pre-Press & CMYK",
+        "Packaging Design"
+      ]
+    },
+    {
+      "id": "ecommerce-content",
+      "indexNumber": "03",
+      "title": {
+        "id": "Operasional E-Commerce & Konten Kreatif",
+        "en": "E-Commerce Operations & Creative Content",
+        "zh": "电商运营与短视频创意内容"
+      },
+      "summary": {
+        "id": "Mengelola operasional toko marketplace secara menyeluruh, optimasi SEO listing produk, siaran langsung multi-kamera, dan produksi video pendek.",
+        "en": "Managing end-to-end marketplace store operations, product SEO optimization, multi-camera live commerce, and short-form educational video production.",
+        "zh": "负责主流电商平台店铺全链路运营、商品 SEO 优化、多机位直播带货以及短视频与 AI 视觉内容制作。"
+      },
+      "capabilities": {
+        "id": [
+          "Operasional Harian Shopee, Tokopedia & TikTok Shop (Sinkronisasi Stok & SLA)",
+          "Optimasi SEO Listing (Tata Letak Visual, Spesifikasi Teknis, SKU, Video Ulasan)",
+          "Program Affiliate Marketing & Manajemen Alokasi Sampel Gratis",
+          "Host Live Marketing & Siaran Langsung Multi-Kamera (OBS Studio)",
+          "Video Pendek Edukasi/Promosi (CapCut Masterclass), Motion Graphics & AI Dreamina"
+        ],
+        "en": [
+          "Daily Shopee, Tokopedia & TikTok Shop Operations (Stock Sync & SLA)",
+          "Product Listing SEO (Visual Layout, Tech Specs, SKU/ID, Review Videos)",
+          "Affiliate Campaign Management & Free Sample Allocation",
+          "Live Marketing Host & Multi-Camera Streaming Setup (OBS Studio)",
+          "Short-Form Video Production (CapCut Masterclass), Motion Graphics & Dreamina AI"
+        ],
+        "zh": [
+          "Shopee、Tokopedia 与 TikTok Shop 日常运营（库存同步与 SLA 履约）",
+          "商品列表 SEO 优化（视觉排版、技术参数、SKU 与测评视频）",
+          "达人分销联盟营销与免费样品分配管理",
+          "直播带货主播及多机位 OBS Studio 推流控制",
+          "短视频制作（CapCut 认证）、动态图形与 Dreamina AI 视觉探索"
+        ]
+      },
+      "tools": [
+        "Shopee & Tokopedia Seller Center",
+        "OBS Studio",
+        "CapCut",
+        "Dreamina AI",
+        "AI Image / TTS"
+      ]
+    },
+    {
+      "id": "noc-systems",
+      "indexNumber": "04",
+      "title": {
+        "id": "NOC, Dukungan Teknis & Standardisasi Layanan",
+        "en": "NOC, Technical Support & Service Standardization",
+        "zh": "网络运维 (NOC)、技术支持与服务标准化"
+      },
+      "summary": {
+        "id": "Menjaga stabilitas jaringan internet retail 24/7, menangani troubleshooting fiber optik, serta membangun SOP layanan pelanggan dan verifikasi aktivasi.",
+        "en": "Monitoring 24/7 retail internet stability, executing fiber-optic diagnostics, and structuring customer service SOPs and escalation ticketing.",
+        "zh": "保障零售宽带网络 7×24 小时稳定运行，执行光纤故障排查，并牵头制定客服标准作业程序 (SOP) 与激活校验流程。"
+      },
+      "capabilities": {
+        "id": [
+          "Pemantauan Jaringan Retail 24/7 (Smart OLT & MikroTik Winbox)",
+          "Troubleshooting Konektivitas, Redaman Fiber Optik & Diagnostik ONU/ONT",
+          "Provisi Konfigurasi Aktivasi Pelanggan Baru, Backup Rutin & Log Tiket",
+          "Koordinasi Kesiapan Teknis Ujian Layanan Jaringan Tetap Lokal (JARTAPLOK 2024)",
+          "Restrukturisasi Pelaporan, Penyusunan SOP Customer Service & Eskalasi Backbone"
+        ],
+        "en": [
+          "24/7 Retail Network Monitoring (Smart OLT & MikroTik Winbox)",
+          "Connectivity Troubleshooting, Fiber Attenuation & ONU/ONT Diagnostics",
+          "New Customer Provisioning, Routine Backups & Ticket Logging",
+          "Technical Readiness Coordination for JARTAPLOK 2024 Exam",
+          "Reporting Restructuring, Customer Service SOP & Backbone Escalation"
+        ],
+        "zh": [
+          "7×24 小时零售网络监控（Smart OLT 与 MikroTik Winbox）",
+          "网络连通性排查、光衰分析及 ONU/ONT 终端诊断",
+          "新用户开通配置、定期数据备份与工单记录管理",
+          "协调 2024 年本地固定网络服务测试 (JARTAPLOK) 技术保障",
+          "推动客服报表重构、SOP 编写及骨干网维护工单升级流程"
+        ]
+      },
+      "tools": [
+        "Smart OLT",
+        "MikroTik Winbox",
+        "Fiber Optic Diagnostics",
+        "ONU/ONT",
+        "Ticketing & SOP"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "cloudpedia",
+      "indexNumber": "01",
+      "title": {
+        "id": "Cloudpedia — Platform Hosting & Domain",
+        "en": "Cloudpedia — Hosting & Domain Platform",
+        "zh": "Cloudpedia — 云主机与域名服务平台"
+      },
+      "subtitle": {
+        "id": "Arsitektur informasi, landing page, alur pencarian & transfer domain, serta dasbor mandiri pelanggan.",
+        "en": "Information architecture, conversion-oriented landing page, domain search/transfer flows, and self-service customer dashboard.",
+        "zh": "信息架构规划、高转化着陆页、域名查询与转移流程以及客户自助控制面板。"
+      },
+      "category": "ui-ux",
+      "categoryLabel": {
+        "id": "UI/UX Design",
+        "en": "UI/UX Design",
+        "zh": "UI/UX 设计"
+      },
+      "featured": true,
+      "organization": "PT. Teknologi Agung Nusantara (Internusa Group)",
+      "period": {
+        "id": "Agustus 2025 – Agustus 2026",
+        "en": "August 2025 – August 2026",
+        "zh": "2025年8月 – 2026年8月"
+      },
+      "role": {
+        "id": "UI/UX Designer",
+        "en": "UI/UX Designer",
+        "zh": "UI/UX 设计师"
+      },
+      "overview": {
+        "id": "Proyek perancangan antarmuka platform layanan cloud hosting dan registrasi domain. Fokus utamanya adalah menyederhanakan alur teknis pembelian domain dan pengelolaan produk hosting agar lebih mudah dipahami dan dikelola pelanggan secara mandiri.",
+        "en": "Interface and experience design for a cloud hosting and domain platform, focused on structuring domain search/transfer journeys and simplifying self-service management for hosting, SSL, and billing.",
+        "zh": "面向云主机与域名注册服务的平台体验设计项目，聚焦于梳理清晰的域名搜索与转移路径，并优化主机、SSL 证书与账单的自助管理流程。"
+      },
+      "responsibilities": {
+        "id": [
+          "Merancang arsitektur informasi (Information Architecture) seluruh layanan platform.",
+          "Mendesain landing page berkonversi tinggi untuk penawaran paket hosting dan domain.",
+          "Menyusun alur pengguna pencarian dan transfer domain yang jelas.",
+          "Merancang dasbor mandiri pelanggan untuk manajemen produk hosting, SSL, dan tagihan."
+        ],
+        "en": [
+          "Designed the overall Information Architecture across platform services.",
+          "Crafted conversion-oriented landing pages for hosting and domain packages.",
+          "Structured clear domain search and domain transfer user flows.",
+          "Designed a self-service customer dashboard for managing hosting products, SSL, and billing."
+        ],
+        "zh": [
+          "规划平台整体信息架构 (Information Architecture)。",
+          "设计面向高转化的云主机与域名套餐着陆页。",
+          "梳理清晰的域名查询与域名转移用户流程。",
+          "设计客户自助控制台，覆盖主机产品、SSL 证书及账单管理。"
+        ]
+      },
+      "deliverables": {
+        "id": [
+          "Arsitektur Informasi & User Flow Platform",
+          "Desain Landing Page Cloudpedia",
+          "Alur Pencarian & Transfer Domain",
+          "Antarmuka Dasbor Mandiri Pelanggan (Hosting, SSL, Tagihan)"
+        ],
+        "en": [
+          "Information Architecture & User Flows",
+          "Cloudpedia Landing Page Design",
+          "Domain Search & Transfer Flow",
+          "Self-Service Customer Dashboard UI (Hosting, SSL, Billing)"
+        ],
+        "zh": [
+          "信息架构与用户流程图",
+          "Cloudpedia 着陆页界面设计",
+          "域名查询与转移交互流程",
+          "客户自助控制台 UI（主机、SSL、账单）"
+        ]
+      },
+      "tools": ["Figma", "Information Architecture", "Wireframing", "User Flow", "Dashboard UI"],
+      "assets": [
+        {
+          "id": "cloudpedia-landing",
+          "label": {
+            "id": "Cloudpedia — Landing Page & Pencarian Domain",
+            "en": "Cloudpedia — Landing Page & Domain Search Flow",
+            "zh": "Cloudpedia — 着陆页与域名查询流程"
+          },
+          "alt": {
+            "id": "Placeholder aset desain landing page Cloudpedia",
+            "en": "Asset placeholder for Cloudpedia landing page design",
+            "zh": "Cloudpedia 着陆页设计原图占位框"
+          },
+          "aspectRatio": "16/9",
+          "placeholderNote": {
+            "id": "Unggah gambar PNG/WebP tampilan landing page & alur cari/transfer domain Cloudpedia lewat Studio Lokal.",
+            "en": "Upload original PNG/WebP screenshot of the Cloudpedia landing page and domain search/transfer flow via Local Studio.",
+            "zh": "请通过本地管理后台上传 Cloudpedia 着陆页与域名查询/转移流程的原始图片。"
+          }
+        },
+        {
+          "id": "cloudpedia-dashboard",
+          "label": {
+            "id": "Cloudpedia — Dasbor Mandiri Pelanggan (Hosting, SSL & Tagihan)",
+            "en": "Cloudpedia — Self-Service Dashboard (Hosting, SSL & Billing)",
+            "zh": "Cloudpedia — 客户自助控制台（主机、SSL 与账单）"
+          },
+          "alt": {
+            "id": "Placeholder aset desain dasbor Cloudpedia",
+            "en": "Asset placeholder for Cloudpedia dashboard design",
+            "zh": "Cloudpedia 控制台设计原图占位框"
+          },
+          "aspectRatio": "16/9",
+          "placeholderNote": {
+            "id": "Unggah tangkapan layar asli antarmuka dasbor pengelolaan hosting, SSL, dan tagihan Cloudpedia.",
+            "en": "Upload original screenshot of the Cloudpedia hosting, SSL, and billing dashboard UI.",
+            "zh": "请上传 Cloudpedia 主机、SSL 与账单自助管理控制台的原始界面截图。"
+          }
+        }
+      ],
+      "externalLinks": [
+        {
+          "label": {
+            "id": "Portofolio Presentasi Online (Google Slides)",
+            "en": "Online Portfolio Presentation (Google Slides)",
+            "zh": "在线作品集演示文稿 (Google Slides)"
+          },
+          "url": "https://docs.google.com/presentation/d/1fvqH2Ca5gcVJwyaFfBkdXkr2NePBSxh3osmXMMEOBdQ/edit?usp=drive_link"
+        }
+      ]
+    },
+    {
+      "slug": "my-internusa",
+      "indexNumber": "02",
+      "title": {
+        "id": "My Internusa — Web CRM & Aplikasi Mobile",
+        "en": "My Internusa — CRM & Mobile App",
+        "zh": "My Internusa — Web CRM 与移动端自助应用"
+      },
+      "subtitle": {
+        "id": "Sistem web CRM operasional internal dan aplikasi mobile self-service untuk layanan pelanggan internet.",
+        "en": "Internal operational web CRM system paired with a customer-facing mobile self-service application.",
+        "zh": "面向内部运营的 Web CRM 系统与面向终端用户的移动端自助服务应用。"
+      },
+      "category": "ui-ux",
+      "categoryLabel": {
+        "id": "UI/UX Design",
+        "en": "UI/UX Design",
+        "zh": "UI/UX 设计"
+      },
+      "featured": true,
+      "organization": "PT. Teknologi Agung Nusantara (Internusa Group)",
+      "period": {
+        "id": "Agustus 2025 – Agustus 2026",
+        "en": "August 2025 – August 2026",
+        "zh": "2025年8月 – 2026年8月"
+      },
+      "role": {
+        "id": "UI/UX Designer",
+        "en": "UI/UX Designer",
+        "zh": "UI/UX 设计师"
+      },
+      "overview": {
+        "id": "Perancangan ekosistem antarmuka ganda untuk operasional tim dan layanan mandiri pelanggan: sistem Web CRM untuk manajemen internal dan aplikasi mobile self-service bagi pelanggan.",
+        "en": "Dual-sided product design covering internal operations through a Web CRM dashboard and customer autonomy through a self-service mobile app.",
+        "zh": "双端产品界面设计项目：包括支撑内部团队运营的 Web CRM 管理后台，以及方便终端用户随时查询与缴费的移动端自助应用。"
+      },
+      "responsibilities": {
+        "id": [
+          "Merancang antarmuka Web CRM untuk manajemen data pelanggan, work order, billing & invoice, helpdesk, dan analitik.",
+          "Merancang aplikasi mobile self-service untuk cek masa aktif layanan, pembayaran tagihan, reminder, dan pendaftaran promo.",
+          "Menghubungkan kebutuhan operasional tim di lapangan dengan pengalaman pelanggan yang ringkas."
+        ],
+        "en": [
+          "Designed the Web CRM system covering customer data management, work orders, billing & invoicing, helpdesk, and analytics.",
+          "Designed the mobile self-service application for checking active service periods, bill payments, reminders, and promo registration.",
+          "Aligned operational field workflows with a streamlined customer self-service interface."
+        ],
+        "zh": [
+          "设计 Web CRM 系统界面，涵盖客户资料管理、工单、计费开票、客服工单及数据分析模块。",
+          "设计移动端自助服务应用，支持套餐有效期查询、账单支付、到期提醒及优惠活动报名。",
+          "结合一线运维与客服流程需求，打造高效直观的双端交互体验。"
+        ]
+      },
+      "deliverables": {
+        "id": [
+          "Desain Sistem Web CRM (Data Pelanggan, Work Order, Billing, Helpdesk, Analitik)",
+          "Desain Aplikasi Mobile Self-Service (Masa Aktif, Pembayaran, Reminder, Promo)",
+          "Alur Pengguna & Prototipe Interaktif"
+        ],
+        "en": [
+          "Web CRM UI (Customer Data, Work Order, Billing, Helpdesk, Analytics)",
+          "Mobile Self-Service App UI (Validity, Billing, Reminders, Promos)",
+          "User Flows & Interactive Prototypes"
+        ],
+        "zh": [
+          "Web CRM 界面（客户数据、工单、计费、客服支持、数据分析）",
+          "移动端自助应用界面（有效期查询、账单缴费、提醒、优惠活动）",
+          "用户流程图与交互原型"
+        ]
+      },
+      "tools": ["Figma", "Web CRM Design", "Mobile App UI", "User Flow", "Prototyping"],
+      "assets": [
+        {
+          "id": "internusa-crm",
+          "label": {
+            "id": "My Internusa — Sistem Web CRM",
+            "en": "My Internusa — Web CRM Interface",
+            "zh": "My Internusa — Web CRM 系统界面"
+          },
+          "alt": {
+            "id": "Placeholder aset desain Web CRM My Internusa",
+            "en": "Asset placeholder for My Internusa Web CRM design",
+            "zh": "My Internusa Web CRM 设计原图占位框"
+          },
+          "aspectRatio": "16/9",
+          "placeholderNote": {
+            "id": "Unggah tampilan asli modul Web CRM (pelanggan, work order, billing, helpdesk, analitik).",
+            "en": "Upload original screenshot of the Web CRM modules (customer records, work order, billing, helpdesk, analytics).",
+            "zh": "请上传 Web CRM 各核心模块（客户资料、工单、计费、帮助台与分析）的原始界面图。"
+          }
+        },
+        {
+          "id": "internusa-mobile",
+          "label": {
+            "id": "My Internusa — Aplikasi Mobile Self-Service",
+            "en": "My Internusa — Mobile Self-Service App",
+            "zh": "My Internusa — 移动端自助应用界面"
+          },
+          "alt": {
+            "id": "Placeholder aset desain aplikasi mobile My Internusa",
+            "en": "Asset placeholder for My Internusa mobile app design",
+            "zh": "My Internusa 移动端应用设计原图占位框"
+          },
+          "aspectRatio": "4/3",
+          "placeholderNote": {
+            "id": "Unggah mockup/layar asli aplikasi mobile (cek masa aktif, bayar tagihan, reminder, pendaftaran promo).",
+            "en": "Upload original mobile UI screens (service validity, bill payment, reminders, promo sign-up).",
+            "zh": "请上传移动端应用核心页面原图（套餐有效期、账单支付、提醒、优惠报名）。"
+          }
+        }
+      ],
+      "externalLinks": [
+        {
+          "label": {
+            "id": "Portofolio Presentasi Online (Google Slides)",
+            "en": "Online Portfolio Presentation (Google Slides)",
+            "zh": "在线作品集演示文稿 (Google Slides)"
+          },
+          "url": "https://docs.google.com/presentation/d/1fvqH2Ca5gcVJwyaFfBkdXkr2NePBSxh3osmXMMEOBdQ/edit?usp=drive_link"
+        }
+      ]
+    },
+    {
+      "slug": "onilink-rebranding",
+      "indexNumber": "03",
+      "title": {
+        "id": "Onilink — Rebranding, Kemasan & Kampanye Kreatif",
+        "en": "Onilink — Brand Rebranding, Packaging & Creative Campaign",
+        "zh": "Onilink — 品牌重塑、产品包装与创意传播"
+      },
+      "subtitle": {
+        "id": "Pembaruan identitas visual merek Onilink, mobile branding armada, slogan kampanye, hingga produksi kemasan ke manufaktur Tiongkok.",
+        "en": "Visual rebranding for Onilink, operational fleet branding, campaign messaging, and physical packaging production with manufacturers in China.",
+        "zh": "主导 Onilink 品牌视觉重塑、运营车队车身涂装、传播口号制定及对接中国工厂的包装量产落地。"
+      },
+      "category": "branding-print",
+      "categoryLabel": {
+        "id": "Branding & Print",
+        "en": "Branding & Print",
+        "zh": "品牌与印刷设计"
+      },
+      "featured": true,
+      "organization": "PT. Teknologi Agung Nusantara (@Onilinkofficial)",
+      "period": {
+        "id": "Agustus 2025 – Agustus 2026",
+        "en": "August 2025 – August 2026",
+        "zh": "2025年8月 – 2026年8月"
+      },
+      "role": {
+        "id": "Creative Designer & Brand Lead",
+        "en": "Creative Designer & Brand Lead",
+        "zh": "创意设计与品牌重塑负责人"
+      },
+      "overview": {
+        "id": "Proyek kepemimpinan kreatif untuk memperbarui identitas visual merek produk Onilink di kanal digital, armada operasional lapangan, hingga produksi kemasan fisik skala manufaktur.",
+        "en": "End-to-end creative direction refreshing the Onilink brand identity across social campaigns, operational fleet vehicles, generative visual assets, and manufactured product packaging.",
+        "zh": "负责 Onilink 品牌全方位视觉焕新，涵盖社交媒体宣传活动、线下运营车队涂装、AI 辅助视觉探索以及对接海外工厂的实体包装生产。"
+      },
+      "responsibilities": {
+        "id": [
+          "Memimpin proyek visual rebranding merek produk 'Onilink'.",
+          "Memproduksi materi mobile branding untuk armada operasional dan merumuskan slogan kampanye media sosial.",
+          "Merancang kemasan fisik produk (packaging) dan berkoordinasi langsung dengan pihak manufaktur luar negeri (Tiongkok) untuk standar warna dan presisi cetak.",
+          "Mengintegrasikan perangkat AI generatif (Dreamina) untuk eksplorasi seni visual inovatif, efek felt art, dan konsep 3D."
+        ],
+        "en": [
+          "Led the visual rebranding project for the 'Onilink' product brand.",
+          "Produced mobile branding artwork for operational fleet vehicles and formulated social campaign slogans.",
+          "Designed physical product packaging and coordinated directly with overseas manufacturers (China) to ensure color standards and print accuracy.",
+          "Integrated Dreamina generative AI tools for visual exploration, felt-art effects, and 3D concepts."
+        ],
+        "zh": [
+          "主导“Onilink”产品品牌的视觉重塑项目。",
+          "制作运营车队移动品牌车身视觉物料，并制定社交媒体传播口号。",
+          "设计产品实体外包装，并与中国制造工厂直接对接确认印刷色彩标准与工艺精度。",
+          "运用 Dreamina 生成式 AI 工具进行创新视觉风格、毛毡艺术及 3D 概念探索。"
+        ]
+      },
+      "deliverables": {
+        "id": [
+          "Identitas Visual Rebranding Onilink & Slogan Kampanye",
+          "Desain Mobile Branding Armada Operasional",
+          "Desain Kemasan Produk Siap Cetak (Koordinasi Manufaktur Tiongkok)",
+          "Eksplorasi Aset Visual AI (Felt Art & Konsep 3D)"
+        ],
+        "en": [
+          "Onilink Visual Rebranding & Campaign Slogans",
+          "Operational Fleet Mobile Branding",
+          "Print-Ready Product Packaging (China Manufacturing Coordination)",
+          "AI Visual Explorations (Felt Art & 3D Concepts)"
+        ],
+        "zh": [
+          "Onilink 品牌重塑视觉规范与营销口号",
+          "运营车队车身涂装设计",
+          "可量产产品包装设计（对接中国工厂标准）",
+          "生成式 AI 视觉探索（毛毡艺术与 3D 概念）"
+        ]
+      },
+      "tools": ["Adobe Illustrator", "Adobe Photoshop", "Packaging Design", "Dreamina AI", "Print Specs"],
+      "assets": [
+        {
+          "id": "onilink-identity",
+          "label": {
+            "id": "Onilink — Identitas Merek & Mobile Branding Armada",
+            "en": "Onilink — Brand Identity & Fleet Mobile Branding",
+            "zh": "Onilink — 品牌形象与车队涂装展示"
+          },
+          "alt": {
+            "id": "Placeholder aset rebranding dan mobile branding Onilink",
+            "en": "Asset placeholder for Onilink rebranding and fleet branding",
+            "zh": "Onilink 品牌重塑与车队涂装占位框"
+          },
+          "aspectRatio": "16/9",
+          "placeholderNote": {
+            "id": "Unggah file visual rebranding Onilink, slogan kampanye, atau foto stiker armada operasional.",
+            "en": "Upload original Onilink rebranding graphics, campaign visuals, or operational fleet photos.",
+            "zh": "请上传 Onilink 品牌重塑视觉稿、活动主视觉或运营车队实拍图。"
+          }
+        },
+        {
+          "id": "onilink-packaging",
+          "label": {
+            "id": "Onilink — Desain Kemasan Produk (Manufaktur Tiongkok)",
+            "en": "Onilink — Physical Product Packaging (China Manufacturing)",
+            "zh": "Onilink — 产品实体包装设计（中国制造对接）"
+          },
+          "alt": {
+            "id": "Placeholder aset desain packaging Onilink",
+            "en": "Asset placeholder for Onilink packaging design",
+            "zh": "Onilink 产品包装设计占位框"
+          },
+          "aspectRatio": "4/3",
+          "placeholderNote": {
+            "id": "Unggah file layout kemasan atau foto hasil cetak packaging fisik.",
+            "en": "Upload original packaging layout files or manufactured box photographs.",
+            "zh": "请上传包装平面展开稿或工厂大货成品实拍图。"
+          }
+        }
+      ],
+      "externalLinks": [
+        {
+          "label": {
+            "id": "Arsip Hasil Desain (Google Drive)",
+            "en": "Design Asset Archive (Google Drive)",
+            "zh": "设计原稿档案 (Google Drive)"
+          },
+          "url": "https://drive.google.com/drive/folders/1EL2jJFdgBxhYmndXVEKaFp9q-bR2oe_e"
+        },
+        {
+          "label": {
+            "id": "Portofolio Slides",
+            "en": "Portfolio Slides",
+            "zh": "作品集演示文稿"
+          },
+          "url": "https://docs.google.com/presentation/d/1fvqH2Ca5gcVJwyaFfBkdXkr2NePBSxh3osmXMMEOBdQ/edit?usp=drive_link"
+        }
+      ]
+    },
+    {
+      "slug": "ecommerce-operations",
+      "indexNumber": "04",
+      "title": {
+        "id": "E-Commerce Operations & Produksi Konten Kreatif",
+        "en": "E-Commerce Operations & Creative Content Production",
+        "zh": "电商平台全链路运营与短视频创意内容制作"
+      },
+      "subtitle": {
+        "id": "Pengelolaan toko Shopee, Tokopedia, TikTok Shop, SEO produk, program afiliasi, Live OBS multi-kamera, dan serial video pendek.",
+        "en": "Shopee, Tokopedia & TikTok Shop operations, listing SEO, affiliate sample programs, multi-camera OBS live streaming, and short-form video series.",
+        "zh": "Shopee、Tokopedia 与 TikTok Shop 店铺运营、商品 SEO 优化、达人分销、OBS 多机位直播及科普短视频制作。"
+      },
+      "category": "ecommerce-content",
+      "categoryLabel": {
+        "id": "E-Commerce & Content",
+        "en": "E-Commerce & Content",
+        "zh": "电商与内容"
+      },
+      "featured": false,
+      "organization": "PT. Teknologi Agung Nusantara (@Onilinkofficial & @AgungStore.id)",
+      "period": {
+        "id": "Agustus 2025 – Agustus 2026",
+        "en": "August 2025 – August 2026",
+        "zh": "2025年8月 – 2026年8月"
+      },
+      "role": {
+        "id": "E-Commerce Specialist & Creative Content Producer",
+        "en": "E-Commerce Specialist & Creative Content Producer",
+        "zh": "电商运营专员与创意内容制作人"
+      },
+      "overview": {
+        "id": "Integrasi antara operasional marketplace harian dan produksi konten video pendek untuk mendorong visibilitas produk, interaksi penonton, serta kepuasan pelanggan.",
+        "en": "Combined daily marketplace operations and short-form video production built to strengthen search visibility, live audience engagement, and store service standards.",
+        "zh": "将电商店铺日常精细化运营与短视频内容生产相结合，兼顾商品搜索曝光、直播间实时互动与店铺服务口碑。"
+      },
+      "responsibilities": {
+        "id": [
+          "Mengelola operasional harian Shopee, Tokopedia, dan TikTok Shop termasuk sinkronisasi stok riil gudang dengan etalase digital serta pemrosesan pesanan sesuai SLA.",
+          "Mengoptimalkan SEO listing produk (tata letak visual, spesifikasi teknis, SKU/ID Produk, dan video ulasan produk).",
+          "Merancang kampanye promosi berkala dan program affiliate marketing termasuk manajemen alokasi sampel gratis untuk affiliator.",
+          "Bertindak sebagai Host Live Marketing dan mengoperasikan sistem siaran langsung multi-kamera (OBS Studio).",
+          "Memproduksi serial video edukasi semi-review ('Belajar Bersama Onilink') untuk TikTok & Instagram Reels."
+        ],
+        "en": [
+          "Managed daily Shopee, Tokopedia, and TikTok Shop operations including real-warehouse stock sync and SLA-compliant order processing.",
+          "Optimized product SEO listings (visual layout, technical specifications, SKU/Product IDs, and review videos).",
+          "Designed periodic promo campaigns and initiated affiliate marketing including free sample allocation management.",
+          "Hosted Live Marketing sessions using a multi-camera OBS Studio streaming setup.",
+          "Produced the educational semi-review series ('Belajar Bersama Onilink') for TikTok & Instagram Reels."
+        ],
+        "zh": [
+          "负责 Shopee、Tokopedia 与 TikTok Shop 日常运营，包括仓库实物库存同步与按 SLA 标准履行订单。",
+          "优化商品列表 SEO（视觉排版、技术规格、SKU/商品编号及测评视频）。",
+          "策划定期促销活动与达人分销联盟计划，并管理达人免费样品分配。",
+          "担任直播带货主播并操作多机位 OBS Studio 推流系统。",
+          "制作发布于 TikTok 与 Instagram Reels 的半测评科普系列视频《Belajar Bersama Onilink》。"
+        ]
+      },
+      "deliverables": {
+        "id": [
+          "Tata Letak Visual & SEO Listing Produk Marketplace",
+          "Sistem Produksi Siaran Langsung Multi-Kamera (OBS)",
+          "Serial Video Pendek 'Belajar Bersama Onilink' (TikTok & Reels)",
+          "Alur Kampanye Promo & Alokasi Sampel Afiliasi"
+        ],
+        "en": [
+          "Marketplace Visual Listing & SEO Structure",
+          "Multi-Camera OBS Live Streaming Setup",
+          "'Belajar Bersama Onilink' Short-Form Video Series",
+          "Affiliate Sample & Promotional Campaign Workflow"
+        ],
+        "zh": [
+          "电商平台商品视觉与 SEO 详情规范",
+          "多机位 OBS 直播推流方案",
+          "《Belajar Bersama Onilink》系列科普短视频",
+          "达人分销样品管理与促销活动流程"
+        ]
+      },
+      "tools": ["Shopee & Tokopedia Seller Center", "TikTok Shop", "OBS Studio", "CapCut", "Dreamina AI"],
+      "assets": [
+        {
+          "id": "ecommerce-seo-live",
+          "label": {
+            "id": "Marketplace SEO & Siaran Langsung Multi-Kamera",
+            "en": "Marketplace Visual SEO & Multi-Camera Live Setup",
+            "zh": "电商平台视觉 SEO 与多机位直播展示"
+          },
+          "alt": {
+            "id": "Placeholder aset e-commerce dan live streaming OBS",
+            "en": "Asset placeholder for marketplace SEO and OBS live streaming",
+            "zh": "电商 SEO 与 OBS 直播画面占位框"
+          },
+          "aspectRatio": "16/9",
+          "placeholderNote": {
+            "id": "Unggah tangkapan layar listing produk (@AgungStore.id / @Onilinkofficial) atau dokumentasi sesi Live OBS.",
+            "en": "Upload original marketplace listing screenshots (@AgungStore.id / @Onilinkofficial) or OBS live session frames.",
+            "zh": "请上传店铺商品视觉截图（@AgungStore.id / @Onilinkofficial）或 OBS 直播间画面。"
+          }
+        }
+      ],
+      "externalLinks": [
+        {
+          "label": {
+            "id": "Arsip Konten & Desain (Google Drive)",
+            "en": "Content & Design Archive (Google Drive)",
+            "zh": "内容与设计档案 (Google Drive)"
+          },
+          "url": "https://drive.google.com/drive/folders/1EL2jJFdgBxhYmndXVEKaFp9q-bR2oe_e"
+        }
+      ]
+    },
+    {
+      "slug": "idnet-csnet-visuals",
+      "indexNumber": "05",
+      "title": {
+        "id": "IDNET & CSNET — Komunikasi Visual & Motion ISP",
+        "en": "IDNET & CSNET — ISP Visual Communication & Motion",
+        "zh": "IDNET & CSNET — ISP 品牌视觉传达与动态图形"
+      },
+      "subtitle": {
+        "id": "Pengembangan katalog perangkat jaringan, brosur, banner iklan, video korporat, dan tata kelola brand guideline.",
+        "en": "Network hardware catalogs, monthly brochures, display ads, corporate videos, and brand guideline governance.",
+        "zh": "开发网络硬件产品画册、月度折页、广告横幅、企业宣传视频及品牌规范管理。"
+      },
+      "category": "branding-print",
+      "categoryLabel": {
+        "id": "Branding & Print",
+        "en": "Branding & Print",
+        "zh": "品牌与印刷设计"
+      },
+      "featured": false,
+      "organization": "PT Internusa Duta Makmur (IDNET) & PT Cahaya Solusindo Internusa (CSNET)",
+      "period": {
+        "id": "Juli 2022 – Agustus 2026",
+        "en": "July 2022 – August 2026",
+        "zh": "2022年7月 – 2026年8月"
+      },
+      "role": {
+        "id": "Graphic Designer",
+        "en": "Graphic Designer",
+        "zh": "平面设计师"
+      },
+      "overview": {
+        "id": "Pengembangan aset komunikasi visual digital dan cetak untuk mendukung pemasaran layanan internet (ISP) sekaligus memelihara repositori aset dan konsistensi brand guideline.",
+        "en": "Ongoing creation of digital and print promotional materials for ISP services alongside centralized asset governance and brand guideline consistency.",
+        "zh": "持续为宽带网络服务 (ISP) 打造线上线下宣传视觉物料，并负责设计资产库维护与全渠道品牌视觉一致性管控。"
+      },
+      "responsibilities": {
+        "id": [
+          "Mengembangkan aset visual promosi digital dan cetak (katalog perangkat keras jaringan, brosur bulanan, banner e-commerce, display ads).",
+          "Memproduksi video pendek promosi, video pengenalan korporat, dan motion graphics edukatif.",
+          "Memelihara repositori aset desain dan memastikan konsistensi panduan identitas merek (brand guideline)."
+        ],
+        "en": [
+          "Created digital and print promotional materials (network hardware catalogs, monthly brochures, e-commerce banners, display ads).",
+          "Produced short promotional videos, corporate intro videos, and educational motion graphics.",
+          "Maintained the brand asset repository and enforced brand guideline consistency across channels."
+        ],
+        "zh": [
+          "开发数字与印刷宣传素材（网络硬件画册、月度折页、电商横幅及展示广告）。",
+          "制作宣传短视频、企业形象片及科普类动态图形 (Motion Graphics)。",
+          "维护设计资产库并确保品牌识别规范在各传播渠道保持一致。"
+        ]
+      },
+      "deliverables": {
+        "id": [
+          "Katalog Perangkat Keras Jaringan & Brosur Bulanan",
+          "Banner E-Commerce & Display Ads",
+          "Video Korporat & Motion Graphics Edukatif",
+          "Repositori Aset Desain & Brand Guideline"
+        ],
+        "en": [
+          "Network Hardware Catalogs & Monthly Brochures",
+          "E-Commerce Banners & Display Ads",
+          "Corporate Videos & Educational Motion Graphics",
+          "Centralized Brand Asset Repository"
+        ],
+        "zh": [
+          "网络硬件产品目录与月度宣传册",
+          "电商横幅与展示广告素材",
+          "企业宣传视频与科普动态图形",
+          "品牌设计资产库与视觉规范"
+        ]
+      },
+      "tools": ["Adobe Creative Cloud", "CapCut", "AI Tools", "Brand Guidelines"],
+      "assets": [
+        {
+          "id": "idnet-collateral",
+          "label": {
+            "id": "IDNET & CSNET — Katalog, Brosur & Materi Digital ISP",
+            "en": "IDNET & CSNET — ISP Catalogs, Brochures & Digital Collateral",
+            "zh": "IDNET & CSNET — ISP 产品画册、折页与数字物料"
+          },
+          "alt": {
+            "id": "Placeholder aset komunikasi visual IDNET dan CSNET",
+            "en": "Asset placeholder for IDNET & CSNET visual collateral",
+            "zh": "IDNET & CSNET 视觉物料占位框"
+          },
+          "aspectRatio": "16/9",
+          "placeholderNote": {
+            "id": "Unggah sampel katalog perangkat jaringan, brosur bulanan, atau frame motion graphics IDNET/CSNET.",
+            "en": "Upload original samples of ISP hardware catalogs, brochures, or motion graphics frames.",
+            "zh": "请上传 IDNET/CSNET 硬件画册、月度折页或动态图形视频截图。"
+          }
+        }
+      ],
+      "externalLinks": [
+        {
+          "label": {
+            "id": "Google Drive Hasil Desain",
+            "en": "Design Repository (Google Drive)",
+            "zh": "设计作品档案 (Google Drive)"
+          },
+          "url": "https://drive.google.com/drive/folders/1EL2jJFdgBxhYmndXVEKaFp9q-bR2oe_e"
+        }
+      ]
+    },
+    {
+      "slug": "noc-technical-support",
+      "indexNumber": "06",
+      "title": {
+        "id": "NOC, Dukungan Teknis Jaringan & Standardisasi SOP",
+        "en": "NOC Technical Support & Service Standardization",
+        "zh": "NOC 网络运维支持与客服流程标准化"
+      },
+      "subtitle": {
+        "id": "Pemantauan jaringan retail 24/7, diagnostik fiber optik, koordinasi JARTAPLOK 2024, dan penyusunan SOP Customer Service.",
+        "en": "24/7 retail network monitoring, fiber-optic diagnostics, JARTAPLOK 2024 technical coordination, and Customer Service SOP structuring.",
+        "zh": "7×24 小时零售网络监控、光纤故障诊断、JARTAPLOK 2024 技术保障协调及客服 SOP 体系建设。"
+      },
+      "category": "noc-systems",
+      "categoryLabel": {
+        "id": "NOC & Systems",
+        "en": "NOC & Systems",
+        "zh": "网络运维与系统"
+      },
+      "featured": false,
+      "organization": "PT Internusa Duta Makmur (IDNET) & PT Cahaya Solusindo Internusa (CSNET)",
+      "period": {
+        "id": "Juli 2022 – Agustus 2026",
+        "en": "July 2022 – August 2026",
+        "zh": "2022年7月 – 2026年8月"
+      },
+      "role": {
+        "id": "Support NOC & Customer Service",
+        "en": "NOC Support & Customer Service",
+        "zh": "NOC 网络支持与客户服务专员"
+      },
+      "overview": {
+        "id": "Operasional teknis jaringan internet retail 24/7 dan standardisasi alur pelayanan pelanggan—fondasi teknis yang memperkuat kepekaan saya saat merancang sistem CRM maupun platform hosting.",
+        "en": "24/7 retail internet network operations and customer support standardization—providing the operational literacy that informs my CRM and hosting UI/UX designs.",
+        "zh": "7×24 小时零售宽带运维及客服流程标准化实践——这一线技术与业务经验也为我后续设计 CRM 与云主机 UI/UX 提供了扎实支撑。"
+      },
+      "responsibilities": {
+        "id": [
+          "Memantau stabilitas infrastruktur jaringan retail 24/7 menggunakan Smart OLT dan MikroTik Winbox.",
+          "Melakukan troubleshooting konektivitas pelanggan, stabilitas redaman fiber optik, dan diagnostik ONU/ONT.",
+          "Mengelola provisi aktivasi pelanggan baru, backup data rutin, dan pencatatan log tiket komplain.",
+          "Mengoordinasikan kesiapan teknis tim IDNET untuk Ujian Layanan Jaringan Tetap Lokal (JARTAPLOK) tahun 2024.",
+          "Memprakarsai restrukturisasi pelaporan, SOP Customer Service, serta standardisasi verifikasi aktivasi pelanggan baru (2024)."
+        ],
+        "en": [
+          "Monitored 24/7 retail internet infrastructure stability using Smart OLT and MikroTik Winbox.",
+          "Executed advanced troubleshooting for connectivity issues, fiber-optic attenuation stability, and ONU/ONT diagnostics.",
+          "Managed new customer provisioning, routine backups, and complaint ticket logging.",
+          "Coordinated IDNET technical team readiness for the 2024 JARTAPLOK network service exam.",
+          "Initiated reporting restructuring, Customer Service SOPs, and new customer activation verification standards (2024)."
+        ],
+        "zh": [
+          "使用 Smart OLT 与 MikroTik Winbox 7×24 小时监控零售网络基础设施稳定性。",
+          "负责用户连接异常、光纤衰减稳定性及 ONU/ONT 终端设备的技术故障排查。",
+          "管理新用户开通配置、日常数据备份与投诉工单日志。",
+          "协调 IDNET 技术团队准备工作，顺利通过 2024 年本地固定网络服务测试 (JARTAPLOK)。",
+          "于 2024 年牵头重构报表系统、编写客服 SOP 并统一新用户开通配置核验标准。"
+        ]
+      },
+      "deliverables": {
+        "id": [
+          "Pemantauan Infrastruktur Retail 24/7 & Provisi Aktivasi",
+          "Koordinasi Kesiapan Teknis JARTAPLOK 2024",
+          "Dokumen SOP Customer Service & Standardisasi Verifikasi (2024)",
+          "Penghargaan The Best of The Year 2024 (Karyawan Paling Kooperatif)"
+        ],
+        "en": [
+          "24/7 Retail Infrastructure Monitoring & Provisioning",
+          "JARTAPLOK 2024 Technical Readiness Coordination",
+          "Customer Service SOP & Activation Verification Standard (2024)",
+          "The Best of The Year 2024 Award (Most Cooperative Employee)"
+        ],
+        "zh": [
+          "7×24 小时零售网络监控与开通配置流程",
+          "JARTAPLOK 2024 技术保障协调成果",
+          "2024 客服 SOP 文档与开通核验标准",
+          "2024 年度最佳员工奖（最具协作精神员工）"
+        ]
+      },
+      "tools": ["Smart OLT", "MikroTik Winbox", "Fiber Optic", "ONU/ONT", "Ticketing System", "SOP Documentation"],
+      "assets": [
+        {
+          "id": "noc-sop-doc",
+          "label": {
+            "id": "Dokumentasi Non-Sensitif Alur SOP / Penghargaan 2024",
+            "en": "Non-Sensitive Process Diagram / 2024 Award Photo",
+            "zh": "脱敏流程示意图 / 2024 年度奖项照片"
+          },
+          "alt": {
+            "id": "Placeholder dokumentasi alur NOC dan penghargaan 2024",
+            "en": "Asset placeholder for NOC workflow diagram or 2024 award",
+            "zh": "NOC 流程与 2024 奖项展示占位框"
+          },
+          "aspectRatio": "16/9",
+          "placeholderNote": {
+            "id": "Hanya unggah foto sertifikat penghargaan 2024 atau diagram alur umum (hindari screenshot data pelanggan/IP sensitif).",
+            "en": "Only upload non-sensitive items such as the 2024 award certificate photo or sanitized workflow diagrams (no customer/IP data).",
+            "zh": "仅建议上传 2024 年度获奖证书照片或脱敏工作流程图（切勿包含客户信息或内网 IP）。"
+          }
+        }
+      ],
+      "externalLinks": [
+        {
+          "label": {
+            "id": "LinkedIn Profil Lengkap",
+            "en": "Full LinkedIn Profile",
+            "zh": "LinkedIn 个人主页"
+          },
+          "url": "https://www.linkedin.com/in/halimik"
+        }
+      ]
+    },
+    {
+      "slug": "sakila-printing",
+      "indexNumber": "07",
+      "title": {
+        "id": "Sakila Printing — Desain Cetak & Pra-Cetak (Pre-Press)",
+        "en": "Sakila Printing — Print Design & Pre-Press Layout",
+        "zh": "Sakila Printing — 印刷品设计与印前制版"
+      },
+      "subtitle": {
+        "id": "Konsultasi brief klien, desain media cetak offset & digital, serta kesiapan teknis file pra-cetak (CMYK, bleed, imposition).",
+        "en": "Client brief consultation, offset & digital print design, and technical pre-press preparation (CMYK, bleed, imposition).",
+        "zh": "客户需求沟通、胶印与数码印刷品设计以及专业印前文件处理（CMYK、出血、拼版与裁切标记）。"
+      },
+      "category": "branding-print",
+      "categoryLabel": {
+        "id": "Branding & Print",
+        "en": "Branding & Print",
+        "zh": "品牌与印刷设计"
+      },
+      "featured": false,
+      "organization": "Sakila Printing",
+      "period": {
+        "id": "Pengalaman Terdahulu",
+        "en": "Prior Experience",
+        "zh": "早期工作经历"
+      },
+      "role": {
+        "id": "Graphic Designer (Pre-Press & Layout)",
+        "en": "Graphic Designer (Pre-Press & Layout)",
+        "zh": "平面设计师（印前制版与排版）"
+      },
+      "overview": {
+        "id": "Pondasi keahlian produksi cetak komersial—menghubungkan kebutuhan visual klien langsung dengan ketelitian teknis mesin cetak offset maupun digital.",
+        "en": "Foundational commercial print production experience bridging client creative briefs with offset and digital press technical precision.",
+        "zh": "扎实的商业印刷制作功底，直接打通客户视觉创意需求与胶印、数码印刷机台的工艺技术要求。"
+      },
+      "responsibilities": {
+        "id": [
+          "Berinteraksi langsung dengan klien untuk mengkaji creative brief menjadi konsep visual media cetak.",
+          "Merancang banner, brosur, mobile branding (stiker kendaraan), kalender, undangan, suvenir, dan kartu nama.",
+          "Mengelola proses revisi secara komunikatif hingga final approval pelanggan.",
+          "Menjalankan prosedur pra-cetak (imposition, konversi CMYK, bleed, margin, crop marks) bersama operator mesin cetak."
+        ],
+        "en": [
+          "Consulted directly with clients to translate creative briefs into print visual concepts.",
+          "Designed banners, brochures, vehicle stickers (mobile branding), calendars, invitations, souvenirs, and business cards.",
+          "Managed client revisions through final production approval.",
+          "Executed pre-press preparation (imposition, CMYK conversion, bleed, margins, crop marks) with press operators."
+        ],
+        "zh": [
+          "直接对接客户梳理创意简报并转化为印刷视觉方案。",
+          "设计横幅、宣传册、车身贴纸、台历、请柬、纪念品及名片等印刷品。",
+          "顺畅沟通修改迭代直至客户最终定稿。",
+          "与印刷操作员协作完成拼版 (Imposition)、CMYK 色彩转换、出血及裁切标记设置。"
+        ]
+      },
+      "deliverables": {
+        "id": [
+          "Desain Produk Cetak Offset & Digital",
+          "File Siap Cetak Standar Pre-Press (CMYK, Bleed, Imposition)"
+        ],
+        "en": [
+          "Offset & Digital Print Product Designs",
+          "Pre-Press Ready Production Files (CMYK, Bleed, Imposition)"
+        ],
+        "zh": [
+          "胶印与数码印刷品视觉设计",
+          "符合印前标准的生产文件（CMYK、出血、拼版）"
+        ]
+      },
+      "tools": ["CorelDRAW", "Adobe Illustrator", "Adobe Photoshop", "CMYK & Pre-Press"],
+      "assets": [
+        {
+          "id": "sakila-print-samples",
+          "label": {
+            "id": "Sakila Printing — Sampel Desain Cetak & Layout Pre-Press",
+            "en": "Sakila Printing — Print & Pre-Press Layout Samples",
+            "zh": "Sakila Printing — 印刷品与印前排版样本"
+          },
+          "alt": {
+            "id": "Placeholder aset sampel desain cetak Sakila Printing",
+            "en": "Asset placeholder for Sakila Printing samples",
+            "zh": "Sakila Printing 印刷作品占位框"
+          },
+          "aspectRatio": "4/3",
+          "placeholderNote": {
+            "id": "Unggah foto hasil cetak atau preview layout brosur, banner, stiker kendaraan, atau kalender.",
+            "en": "Upload photos of printed collateral or layout previews (brochures, banners, vehicle stickers, calendars).",
+            "zh": "请上传印刷成品实拍图或折页、横幅、车身贴纸排版预览图。"
+          }
+        }
+      ],
+      "externalLinks": [
+        {
+          "label": {
+            "id": "Google Drive Hasil Desain",
+            "en": "Design Archive (Google Drive)",
+            "zh": "设计原稿档案 (Google Drive)"
+          },
+          "url": "https://drive.google.com/drive/folders/1EL2jJFdgBxhYmndXVEKaFp9q-bR2oe_e"
+        }
+      ]
+    }
+  ]
+}

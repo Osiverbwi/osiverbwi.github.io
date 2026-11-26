@@ -1,29 +1,40 @@
-# osiverbwi.github.io
+# osiverbwi.github.io — Portofolio Multidisiplin HALIMIK
 
-Repositori kode sumber website portofolio **Halimik (Osiverbwi)** — *UI/UX & Graphic Designer* yang di-host menggunakan **GitHub Pages** (`https://osiverbwi.github.io`).
+Website portofolio resmi **HALIMIK (`osiverbwi`)** dengan gaya desain **Modern Editorial Minimalist**, dibangun menggunakan **React + Vite + Tailwind CSS + Framer Motion + HashRouter** dan dukungan pilihan bahasa **Indonesia (`ID`)**, **English (`EN`)**, dan **Mandarin (`中文`)**.
 
-## Tautan Utama
+## Teknologi
 
-- **Portofolio Slides:** [Google Slides](https://docs.google.com/presentation/d/1fvqH2Ca5gcVJwyaFfBkdXkr2NePBSxh3osmXMMEOBdQ/edit?usp=drive_link)
-- **Arsip Karya Desain:** [Google Drive](https://drive.google.com/drive/folders/1EL2jJFdgBxhYmndXVEKaFp9q-bR2oe_e)
-- **LinkedIn:** [linkedin.com/in/halimik](https://www.linkedin.com/in/halimik)
-- **Dribbble:** [dribbble.com/osiverbwi](https://dribbble.com/osiverbwi)
+- React 18 + TypeScript
+- Vite 5 (`base: '/'` untuk `https://osiverbwi.github.io/`)
+- Tailwind CSS
+- Framer Motion
+- React Router (`HashRouter`)
 
-## Struktur Folder
-
-```text
-osiverbwi.github.io/
-├── index.html      # Halaman utama portofolio (Hero, Tentang, Karya, Pengalaman, Keahlian, Sertifikasi, Kontak)
-├── styles.css      # Desain dan layout responsif tema gelap modern
-├── script.js       # Menu mobile, filter kategori karya, dan tahun dinamis
-├── assets/         # Folder untuk gambar, foto profil, dan ikon
-└── README.md       # Dokumentasi proyek
-```
-
-## Cara Upload (Push) ke GitHub Pages
+## Cara Menjalankan Secara Lokal
 
 ```bash
-git add .
-git commit -m "Build Halimik portfolio website"
-git push -u origin main
+npm install
+npm run dev
 ```
+
+## Cara Memperbarui Isi Konten
+
+Seluruh data portofolio dipisahkan dari komponen antarmuka agar mudah dirawat di folder `src/data/`:
+
+- `src/data/profile.ts` — Ringkasan profil, lokasi, dan tautan publik
+- `src/data/expertise.ts` — 4 pilar keahlian
+- `src/data/projects.ts` — Daftar proyek, studi kasus, dan placeholder aset gambar
+- `src/data/experience.ts` — Riwayat kerja
+- `src/data/education.ts` — Pendidikan
+- `src/data/credentials.ts` — Sertifikasi & nomor kredensial
+- `src/data/recognition.ts` — Penghargaan & pencapaian
+
+## Cara Menambahkan Gambar Asli
+
+1. Simpan gambar proyek (PNG/JPG/WebP) ke dalam folder `public/assets/`.
+2. Tambahkan properti `src: '/assets/nama-gambar.webp'` pada item aset yang sesuai di `src/data/projects.ts`.
+
+## Catatan Privasi & Deploy GitHub Pages
+
+- File CV PDF, folder `private/`, dan nomor telepon pribadi tidak dipublikasikan.
+- Workflow GitHub Actions sudah disiapkan di `.github/workflows/deploy.yml`. Saat siap mempublikasikan ke GitHub Pages, pastikan menu **Settings → Pages → Source** di GitHub disetel ke **GitHub Actions**.
