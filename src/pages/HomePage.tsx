@@ -18,38 +18,60 @@ export function HomePage() {
     <PageWrapper title={uiStrings.nav.home[lang]} description={profileData.summary[lang]}>
       {/* Editorial Hero */}
       <section className="border-b border-editorial-border pb-16 md:pb-24">
-        <p className="mb-4 text-xs font-semibold uppercase tracking-[0.14em] text-editorial-accent">
-          {uiStrings.home.eyebrow[lang]}
-        </p>
-        <h1 className="max-w-4xl font-display text-4xl font-semibold leading-[1.08] tracking-tight text-editorial-ink md:text-6xl">
-          {profileData.heroHeadline[lang]}
-        </h1>
-        <p className="mt-6 max-w-3xl text-base leading-relaxed text-editorial-slate md:text-lg">
-          {profileData.summary[lang]}
-        </p>
+        <div className="grid items-center gap-10 lg:grid-cols-12">
+          <div className={profileData.avatarSrc ? 'lg:col-span-8' : 'lg:col-span-12'}>
+            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.14em] text-editorial-accent">
+              {uiStrings.home.eyebrow[lang]}
+            </p>
+            <h1 className="max-w-4xl font-display text-4xl font-semibold leading-[1.08] tracking-tight text-editorial-ink md:text-6xl">
+              {profileData.heroHeadline[lang]}
+            </h1>
+            <p className="mt-6 max-w-3xl text-base leading-relaxed text-editorial-slate md:text-lg">
+              {profileData.summary[lang]}
+            </p>
 
-        <div className="mt-8 flex flex-wrap items-center gap-4">
-          <Link
-            to="/portfolio"
-            className="inline-flex items-center gap-2 rounded-lg bg-editorial-ink px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-editorial-accent"
-          >
-            {uiStrings.home.ctaPortfolio[lang]}
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
-          <Link
-            to="/contact"
-            className="inline-flex items-center gap-2 rounded-lg border border-editorial-border bg-editorial-surface px-5 py-3 text-sm font-medium text-editorial-ink transition-colors hover:border-editorial-accent hover:text-editorial-accent"
-          >
-            {uiStrings.home.ctaContact[lang]}
-          </Link>
-          <a
-            href={profileData.links.slides}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-2 py-2 text-sm font-medium text-editorial-accent hover:underline"
-          >
-            Google Slides <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-          </a>
+            <div className="mt-8 flex flex-wrap items-center gap-4">
+              <Link
+                to="/portfolio"
+                className="inline-flex items-center gap-2 rounded-lg bg-editorial-ink px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-editorial-accent"
+              >
+                {uiStrings.home.ctaPortfolio[lang]}
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link
+                to="/contact"
+                className="inline-flex items-center gap-2 rounded-lg border border-editorial-border bg-editorial-surface px-5 py-3 text-sm font-medium text-editorial-ink transition-colors hover:border-editorial-accent hover:text-editorial-accent"
+              >
+                {uiStrings.home.ctaContact[lang]}
+              </Link>
+              <a
+                href={profileData.links.slides}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-2 py-2 text-sm font-medium text-editorial-accent hover:underline"
+              >
+                Google Slides <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+            </div>
+          </div>
+
+          {profileData.avatarSrc && (
+            <aside className="lg:col-span-4">
+              <figure className="mx-auto max-w-xs overflow-hidden rounded-2xl border border-editorial-border bg-editorial-surface p-2.5 lg:ml-auto lg:max-w-none">
+                <img
+                  src={profileData.avatarSrc}
+                  alt={profileData.name}
+                  className="aspect-[4/5] w-full rounded-xl object-cover object-top"
+                />
+                <figcaption className="flex items-center justify-between gap-2 px-2 pb-1 pt-3 text-xs">
+                  <span className="font-display font-semibold text-editorial-ink">
+                    {profileData.name}
+                  </span>
+                  <span className="text-editorial-muted">@{profileData.handle}</span>
+                </figcaption>
+              </figure>
+            </aside>
+          )}
         </div>
       </section>
 

@@ -50,7 +50,7 @@ export function AboutPage() {
               <img
                 src={profileData.avatarSrc}
                 alt={profileData.name}
-                className="aspect-[4/3] w-full object-cover"
+                className="aspect-[4/5] w-full object-cover object-top"
               />
             </div>
           )}
